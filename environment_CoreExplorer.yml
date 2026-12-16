@@ -1,0 +1,19 @@
+name: env_CoreExplorer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - openpyxl
+  - xlsxwriter
+  - matplotlib-base
+  - pillow
+  - pytest
+  - pywin32
+  - pip
+  - pip:
+    - streamlit>=1.68
+    - python-calamine>=0.2

@@ -1,0 +1,33 @@
+# Citation metadata. GitHub shows it as "Cite this repository"; Zenodo reads it when a release is archived.
+# Before each new release: update "version" and "date-released". After the first DOI: fill "doi" (concept DOI).
+cff-version: 1.2.0
+message: "If you use LAM+ Core Explorer, please cite it as below."
+type: software
+title: "LAM+ Core Explorer: exploration and post-processing of Avaatech XRF core scanner data"
+abstract: >-
+  LAM+ Core Explorer is a Streamlit application for the second part of the processing of
+  Avaatech XRF core scanner (XRF-CS) data, after LAM+ Core QC. From the RAW export, the
+  LAM+ Core QC output, Avaatech workbooks of other laboratories or simple tables of depth
+  and/or age with element counts, it builds the composite depth and applies an age model,
+  masks quality-flagged positions, helps choose the element pool by voltage and counting
+  quality, runs a centred log-ratio (CLR) principal component analysis, and writes a
+  documented workbook and numbered figures. Interface in English, Portuguese and Spanish.
+authors:
+  - family-names: Ballalai
+    given-names: João Marcelo
+    affiliation: "LAM+ Laboratory; Oceanography and Paleoceanography Laboratory (LOOP); Universidade Federal Fluminense (UFF)"
+    email: joaoballalai@id.uff.br
+    orcid: "https://orcid.org/0000-0002-8896-6816"
+version: "0.5.5"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/JMBallalai/lamplus-Core-Explorer"
+keywords:
+  - XRF core scanning
+  - XRF-CS
+  - Avaatech
+  - paleoceanography
+  - sediment cores
+  - centred log-ratio
+  - principal component analysis
+  - Streamlit

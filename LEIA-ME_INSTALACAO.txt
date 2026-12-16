@@ -1,0 +1,80 @@
+﻿LAM+ Core Explorer 0.5.5 - instalação / installation
+=====================================================
+
+PORTUGUÊS
+1. Extraia o zip numa pasta definitiva (botão direito > "Extrair tudo..."),
+   por exemplo Documentos\LAMplus-Core-Explorer. Não rode de dentro do zip.
+2. Dê dois cliques em  instalar_LAMplus_CoreExplorer.bat
+   - Precisa do Python 3.11 a 3.13. Se não houver, o instalador avisa:
+     baixe em https://www.python.org/downloads/windows/ (ex.: Python 3.12),
+     marque "Add python.exe to PATH" na primeira tela e rode o instalador de novo.
+   - Precisa de internet durante a instalação (alguns minutos na primeira vez).
+3. Abra pelo ícone "LAM+ Core Explorer" na área de trabalho. O app abre no
+   navegador; mantenha a janela preta aberta enquanto usa (fechá-la encerra o app).
+Não mova a pasta depois de instalar: o ícone abre o app a partir dela.
+Para atualizar: extraia o zip da versão nova em qualquer pasta
+e rode o instalador dela. Ele acha a versão instalada, pergunta se pode
+substituí-la (Enter = sim) e a substitui sozinho, na pasta dela: o código é
+trocado, o .venv é mantido e atualizado, e o ícone continua o mesmo. Seus
+resultados não são tocados. Depois, a pasta extraída pode ser apagada.
+Feche o app antes de atualizar.
+Para desinstalar: apague a pasta e o ícone.
+
+O QUE O APP LÊ
+O Core Explorer lê a planilha do scanner XRF Avaatech. Funciona com a
+exportação RAW, mas o melhor é passar os dados RAW antes pelo LAM+ Core QC:
+https://github.com/lam-plus/lamplus-Avaatech-QC
+Na etapa 0 basta carregar UMA planilha, de um destes tipos (o app reconhece):
+  1. RAW do Avaatech;
+  2. saída do LAM+ Core QC (recomendado);
+  3. qualquer uma das duas editada à mão (linhas QF2/QF3 removidas, coluna de
+     profundidade composta, ex. "Composite depth (cm)", e de idade, ex. "Age (ka)");
+  4. planilha Avaatech de outro laboratório (ex.: LSCE);
+  5. tabela simples: profundidade e/ou idade + contagens de elementos.
+Ao abrir, o app mostra um tour pela tela; o botão "Guide" na barra verde o abre
+de novo. Idiomas da tela: EN, PT, ES (os arquivos são gravados em inglês).
+
+Sem informação de QC, a etapa 2 avisa que não há máscara (botão "Avançar") e
+as saídas são marcadas NOT QC-CHECKED. As réplicas (Rep1, Rep2) da planilha
+são sempre usadas. Há um vídeo-tutorial narrado (botão "Video" na barra verde;
+arquivos na pasta "tutorials").
+
+ENGLISH
+1. Extract the zip to a folder that will stay (right click > "Extract All..."),
+   e.g. Documents\LAMplus-Core-Explorer. Do not run it from inside the zip.
+2. Double-click  instalar_LAMplus_CoreExplorer.bat
+   - Needs Python 3.11 to 3.13. If it is missing the installer says so:
+     get it from https://www.python.org/downloads/windows/ (e.g. Python 3.12),
+     tick "Add python.exe to PATH" on its first screen, then run the installer again.
+   - Needs internet during the install (a few minutes the first time).
+3. Open it from the "LAM+ Core Explorer" icon on the desktop. The app opens in
+   the browser; keep the black window open while you use it (closing it stops the app).
+Do not move the folder after installing: the icon starts the app from it.
+To update: extract the zip of the new version anywhere and run
+its installer. It finds the installed version, asks whether to replace it
+(Enter = yes) and replaces it by itself, in its own folder: the code is
+swapped, the .venv is kept and updated, the icon stays the same. Your results
+are not touched. The extracted folder can then be deleted. Close the app first.
+To uninstall: delete the folder and the icon.
+
+WHAT THE APP READS
+Core Explorer reads the workbook of the Avaatech XRF core scanner. The RAW
+export works, but run the RAW data through LAM+ Core QC first for the best result:
+https://github.com/lam-plus/lamplus-Avaatech-QC
+In step 0 load ONE workbook of any of these kinds (the app recognises it):
+  1. RAW Avaatech export;
+  2. LAM+ Core QC output (recommended);
+  3. either one edited by hand (QF2/QF3 rows removed, a composite depth column,
+     e.g. "Composite depth (cm)", and an age column, e.g. "Age (ka)");
+  4. an Avaatech workbook of another laboratory (e.g. LSCE);
+  5. a simple table: depth and/or age + element counts.
+A tour of the screen opens with the app; "Guide" in the green bar opens it again.
+Screen languages: EN, PT, ES (files are written in English).
+
+Without QC information, step 2 says there is no mask ("Next step") and the
+outputs are marked NOT QC-CHECKED. The replicates (Rep1, Rep2) of the workbook
+are always used. A narrated video tutorial is included ("Video" button in the
+green bar; files in the "tutorials" folder).
+
+Linux: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+       && .venv/bin/python setup_shortcut.py   (see README.md)

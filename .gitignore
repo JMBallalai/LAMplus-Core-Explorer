@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+*.log
+.venv/
+
+# personal launcher (not part of the app)
+abrir_LAMplus_CoreExplorer.bat

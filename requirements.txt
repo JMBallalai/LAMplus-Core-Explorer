@@ -1,0 +1,16 @@
+# LAM+ XRF-CS Core Explorer. Python 3.11 to 3.13 (Streamlit 1.68 needs Python 3.11 or newer).
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+openpyxl>=3.1
+xlsxwriter>=3.1        # writes the workbooks (about 3.5x faster than openpyxl)
+python-calamine>=0.2   # reads the workbooks (10-20x faster); without it pandas falls back to openpyxl
+# optional: PCA engine and N_eff from the user's library (C:\AI-Python-source\library)
+# pyleoclim>=1.0
+# interface
+streamlit>=1.68
+pillow>=10
+pytest>=8
+pywin32; sys_platform == "win32"  # only for setup_shortcut.py (desktop shortcut on Windows); not used by src/
