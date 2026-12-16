@@ -1,0 +1,16 @@
+# Dependabot: once a month, proposes updates of the Python packages (requirements.txt) and of the
+# GitHub Actions used by the tests. Each proposal runs the tests before anyone accepts it.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: monthly
+    # requirements.txt sets minimum versions (>=): propose a change only when a new version falls outside them,
+    # not to raise the minimums every time a package releases
+    versioning-strategy: increase-if-necessary
+    open-pull-requests-limit: 5
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
