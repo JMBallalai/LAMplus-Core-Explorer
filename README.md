@@ -4,10 +4,8 @@
 
 # LAM+ XRF-CS Core Explorer
 
-<!-- After the first release on Zenodo, replace CONCEPT-RECORD-ID by the number of the concept DOI
-     (10.5281/zenodo.<number>, "Cite all versions") and remove this comment. -->
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.CONCEPT-RECORD-ID"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.CONCEPT-RECORD-ID.svg" alt="DOI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25304659"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25304659.svg" alt="DOI"></a>
   <img src="https://img.shields.io/badge/python-3.11%E2%80%933.13-blue" alt="Python 3.11–3.13">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/built%20with-Streamlit-FF4B4B" alt="Streamlit">
@@ -330,7 +328,7 @@ If you use LAM+ Core Explorer in a publication, cite the version you used (the D
 Zenodo page; the DOI in the badge above always points to the latest version):
 
 > Ballalai, J. M. (2026). *LAM+ Core Explorer: exploration and post-processing of Avaatech XRF core scanner
-> data* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.CONCEPT-RECORD-ID
+> data* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25304659
 
 The same data are in `CITATION.cff` (GitHub shows them under *Cite this repository*).
 

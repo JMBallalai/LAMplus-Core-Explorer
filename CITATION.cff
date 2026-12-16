@@ -1,5 +1,5 @@
 # Citation metadata. GitHub shows it as "Cite this repository"; Zenodo reads it when a release is archived.
-# Before each new release: update "version" and "date-released". After the first DOI: fill "doi" (concept DOI).
+# Before each new release: update "version" and "date-released". "doi" is the concept DOI (all versions).
 cff-version: 1.2.0
 message: "If you use LAM+ Core Explorer, please cite it as below."
 type: software
@@ -19,6 +19,7 @@ authors:
     email: joaoballalai@id.uff.br
     orcid: "https://orcid.org/0000-0002-8896-6816"
 version: "1.0.0"
+doi: 10.5281/zenodo.25304659
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/JMBallalai/LAMplus-Core-Explorer"
