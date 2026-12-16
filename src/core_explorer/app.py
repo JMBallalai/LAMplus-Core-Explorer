@@ -1483,14 +1483,21 @@ def save_plan(an) -> dict:
     return plan
 
 
+def inside_code_folder(root) -> bool:
+    """Results never go inside the folder of the app (nor the laboratory's code folder C:\\AI-Python-source)."""
+    r = Path(root).resolve()
+    app_dir = U.ASSETS.parent.resolve()
+    return r == app_dir or app_dir in r.parents or r.as_posix().lower().startswith("c:/ai-python-source")
+
+
 def ask_step5(an):
     d = ss()
     root = (d.get("out_root") or "").strip().strip('"')
     if not root:
         d["flash"] = ("error", "Choose an output folder.")
         return
-    if Path(root).resolve().as_posix().lower().startswith("c:/ai-python-source"):
-        d["flash"] = ("error", "Results are never written inside C:\\AI-Python-source: choose another folder.")
+    if inside_code_folder(root):
+        d["flash"] = ("error", "Results are never written inside the folder of the app: choose another folder.")
         return
     an.p.output_root, an.p.layout = root, d["layout"]
     save_prefs(out_root=root, layout=d["layout"])
@@ -1613,8 +1620,8 @@ def explore_save_panel(an):
 def save_exploration(an):
     d = ss()
     root = Path(d.get("out_root") or d["prefs"].get("out_root", str(default_root())))
-    if root.resolve().as_posix().lower().startswith("c:/ai-python-source"):
-        d["flash"] = ("error", "Results are never written inside C:\\AI-Python-source: choose another folder in step 5.")
+    if inside_code_folder(root):
+        d["flash"] = ("error", "Results are never written inside the folder of the app: choose another folder in step 5.")
         return
     try:
         out, kind, items = explore_current(an)
@@ -1836,8 +1843,8 @@ def save_comparison(an, kinds=None, tables=True):
     ha, hb = cmp_pair(an)
     kinds = list(d.get("cmp_show") or []) if kinds is None else list(kinds)
     root = Path(d.get("out_root") or d["prefs"].get("out_root", str(default_root())))
-    if root.resolve().as_posix().lower().startswith("c:/ai-python-source"):
-        d["flash"] = ("error", "Results are never written inside C:\\AI-Python-source: choose another folder in step 5.")
+    if inside_code_folder(root):
+        d["flash"] = ("error", "Results are never written inside the folder of the app: choose another folder in step 5.")
         return
     folder = root / an.p.core / f"compare_v{ha['version']}-v{hb['version']}_{time.strftime('%Y-%m-%d_%H%M')}"
     try:

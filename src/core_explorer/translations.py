@@ -1155,4 +1155,6 @@ TR.update({
     '{a} positions measured {b} times ({c})': ('{a} posições medidas {b} vezes ({c})', '{a} posiciones medidas {b} veces ({c})'),
     'from the input file: {a}': ('do arquivo de entrada: {a}', 'del archivo de entrada: {a}'),
     'No QC information (no QualityFlag column): nothing is masked and every output is marked NOT QC-CHECKED': ('Sem informação de QC (sem coluna QualityFlag): nada é mascarado e todas as saídas são marcadas NOT QC-CHECKED', 'Sin información de QC (sin columna QualityFlag): nada se enmascara y todas las salidas se marcan NOT QC-CHECKED'),
+    'Results are never written inside the folder of the app: choose another folder.': ('Nenhum resultado é gravado dentro da pasta do app: escolha outra pasta.', 'Ningún resultado se guarda dentro de la carpeta de la app: elija otra carpeta.'),
+    'Results are never written inside the folder of the app: choose another folder in step 5.': ('Nenhum resultado é gravado dentro da pasta do app: escolha outra pasta na etapa 5.', 'Ningún resultado se guarda dentro de la carpeta de la app: elija otra carpeta en el paso 5.'),
 })

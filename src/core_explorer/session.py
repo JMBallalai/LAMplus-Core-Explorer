@@ -4,13 +4,13 @@ core_explorer.session
 
 Session bookkeeping: the output folder, the activity log, the issues log,
 the figure registry (file names `<bloco>-NN.<slug>.png`, bloco = workbook
-stem, as in C:\\AI-Python-source\\docs\\arquitetura.md), `session.json`
+stem), `session.json`
 and `notas.md`.
 
 Output layouts:
 - ``lamplus`` (default): <root>/<core>/pool-v<k>_<YYYY-MM-DD_HHMM>/
 - ``flat``: <root>/<core>_pool-v<k>_<YYYY-MM-DD_HHMM>/ (directly in the chosen folder)
-- ``ai_python`` (command line only; Ballalai's structure, DEVELOPMENT.md section 2):
+- ``ai_python`` (command line only; the folder structure of the author's projects):
   <root>/XRF-CS/<core>/analises/core_explorer_pool-v<k>_<YYYY-MM-DD>[_vN]/
 
 Fonte do dado: not applicable (bookkeeping).
