@@ -8,7 +8,7 @@ element column to a clean element id, and splits measurement rows (Rep0)
 from replicate rows (Rep1, Rep2...). Nothing in the input is changed:
 the original columns travel untouched in `ScanSheet.raw`.
 
-Also read (0.5.5):
+Also read (1.0.0):
 - Avaatech exports from other laboratories (e.g. LSCE) with extra sheets and a composite depth column before the
   Avaatech columns ("Core  Depth (cm)", increasing through the sheet, blank rows between sections) next to the
   section ruler (CoreDepth, restarting at each section); empty voltage sheets are skipped.

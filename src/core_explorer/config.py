@@ -16,7 +16,7 @@ from __future__ import annotations
 import re
 
 APP_NAME = "LAM+ XRF-CS Core Explorer"
-VERSION = "0.5.5"
+VERSION = "1.0.0"
 QC_URL = "https://github.com/lam-plus/lamplus-Avaatech-QC"
 
 # ---------------------------------------------------------------------------
