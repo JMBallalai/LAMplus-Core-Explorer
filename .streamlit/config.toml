@@ -1,0 +1,25 @@
+# LAM+ Core Explorer - Streamlit theme (lamplus.org colours)
+[theme]
+base = "light"
+primaryColor = "#0b5d4a"
+backgroundColor = "#f3f6f2"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1b2a2f"
+borderColor = "#d6e1db"
+baseRadius = "8px"
+font = "sans-serif"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+maxUploadSize = 1000
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+magicEnabled = false
+fastReruns = true
