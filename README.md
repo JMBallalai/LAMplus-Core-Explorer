@@ -22,7 +22,7 @@ Part II of the LAM+ XRF-CS workflow: exploration of Avaatech XRF core scanner
 data after (or without) the quality check of
 [lamplus-Avaatech-QC](https://github.com/lam-plus/lamplus-Avaatech-QC).
 
-Version 0.5.5, the first public release, covers the exploration of a core (steps 0-7) in a two-pane Streamlit
+Version 1.0.0, the first public release, covers the exploration of a core (steps 0-7) in a two-pane Streamlit
 interface in English, Portuguese and Spanish, and on the command line. Sampling plans, discrete data and
 calibration come in later versions.
 
@@ -330,7 +330,7 @@ If you use LAM+ Core Explorer in a publication, cite the version you used (the D
 Zenodo page; the DOI in the badge above always points to the latest version):
 
 > Ballalai, J. M. (2026). *LAM+ Core Explorer: exploration and post-processing of Avaatech XRF core scanner
-> data* (Version 0.5.5) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.CONCEPT-RECORD-ID
+> data* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.CONCEPT-RECORD-ID
 
 The same data are in `CITATION.cff` (GitHub shows them under *Cite this repository*).
 

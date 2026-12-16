@@ -18,7 +18,7 @@ authors:
     affiliation: "LAM+ Laboratory; Oceanography and Paleoceanography Laboratory (LOOP); Universidade Federal Fluminense (UFF)"
     email: joaoballalai@id.uff.br
     orcid: "https://orcid.org/0000-0002-8896-6816"
-version: "0.5.5"
+version: "1.0.0"
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/JMBallalai/LAMplus-Core-Explorer"

@@ -4,7 +4,7 @@ Finds an installation of an earlier (or the same) version before the installer g
 replaces it automatically: the files of the new version are copied over the installed folder, its .venv is kept
 (and updated by the installer), and the desktop icon keeps opening the same folder.
 
-Fonte: written for the LAM+ Core Explorer installer (0.5.5). Obtido em: 2026-12-15.
+Fonte: written for the LAM+ Core Explorer installer (1.0.0). Obtido em: 2026-12-15.
 Reproduzir: called by instalar_LAMplus_CoreExplorer.bat; by hand:
     python install_update.py --target-file <file>      (writes the folder where the install must go on)
 Exit codes: 0 go on (folder in the target file), 2 cancelled by the user, 1 error.

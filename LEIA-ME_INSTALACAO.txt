@@ -1,4 +1,4 @@
-﻿LAM+ Core Explorer 0.5.5 - instalação / installation
+﻿LAM+ Core Explorer 1.0.0 - instalação / installation
 =====================================================
 
 PORTUGUÊS
