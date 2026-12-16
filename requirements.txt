@@ -7,7 +7,6 @@ matplotlib>=3.8
 openpyxl>=3.1
 xlsxwriter>=3.1        # writes the workbooks (about 3.5x faster than openpyxl)
 python-calamine>=0.2   # reads the workbooks (10-20x faster); without it pandas falls back to openpyxl
-# optional: PCA engine and N_eff from the user's library (C:\AI-Python-source\library)
 # pyleoclim>=1.0
 # interface
 streamlit>=1.68

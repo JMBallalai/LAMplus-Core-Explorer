@@ -11,8 +11,8 @@
   <img src="https://img.shields.io/badge/python-3.11%E2%80%933.13-blue" alt="Python 3.11–3.13">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/built%20with-Streamlit-FF4B4B" alt="Streamlit">
-  <a href="https://github.com/JMBallalai/lamplus-Core-Explorer/actions/workflows/tests.yml"><img src="https://github.com/JMBallalai/lamplus-Core-Explorer/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <a href="https://github.com/JMBallalai/lamplus-Core-Explorer/security/dependabot"><img src="https://img.shields.io/badge/dependabot-enabled-025E8C?logo=dependabot" alt="Dependabot"></a>
+  <a href="https://github.com/JMBallalai/LAMplus-Core-Explorer/actions/workflows/tests.yml"><img src="https://github.com/JMBallalai/LAMplus-Core-Explorer/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <a href="https://github.com/JMBallalai/LAMplus-Core-Explorer/security/dependabot"><img src="https://img.shields.io/badge/dependabot-enabled-025E8C?logo=dependabot" alt="Dependabot"></a>
 </p>
 
 **Download:** the latest version is on the *Releases* page of this repository (`LAMplus-Core-Explorer_<version>.zip`);
@@ -72,9 +72,8 @@ parallel, and a Windows installer that creates the desktop icon and updates an e
 
 Other users: extract the zip and double-click `instalar_LAMplus_CoreExplorer.bat`
 (see `LEIA-ME_INSTALACAO.txt`); then open it from the "LAM+ Core Explorer" icon on
-the desktop. In the laboratory, `abrir_LAMplus_CoreExplorer.bat` activates the
-conda environment `env_AvaatechQC` of LAM+ Core QC (with `xlsxwriter` and
-`python-calamine` added), or run `python launch.py`. The page opens in the browser.
+the desktop, or run `python launch.py` from the app folder in any Python environment that has the packages of
+`requirements.txt`. The page opens in the browser.
 
 - **Green bar** (top): language of the interface (EN, PT, ES; the files are
   always written in English), **Guide**, and links to LAM+ Core QC on GitHub
@@ -187,7 +186,7 @@ conda environment `env_AvaatechQC` of LAM+ Core QC (with `xlsxwriter` and
   ticked to `<folder>/<core>/compare_vA-vB_<date>_<time>`.
 
 Nothing is written before step 5 (or a saved plot or comparison). Results are never written inside
-`C:\AI-Python-source`; the last output folder and layout are remembered in
+the folder of the app; the last output folder and layout are remembered in
 `~/.lamplus_core_explorer.json`. The look follows lamplus.org (accent
 `#0b5d4a`, background `#f3f6f2`, pill buttons) and the Core QC flag colours;
 the theme is in `.streamlit/config.toml`.
@@ -250,9 +249,9 @@ it stops the app. To uninstall, delete the app folder and the desktop icon.
 
 ```
 pip install -r requirements.txt
-set PYTHONPATH=src;C:\AI-Python-source
+set PYTHONPATH=src
 python -m core_explorer --input "<QC output>.xlsx" --raw "<RAW>.xlsx" --core DGL-1913 ^
-    --sections sections.csv --out "<AI-Python projects>" --layout ai_python
+    --sections sections.csv --out "<results folder>"
 ```
 
 `--layout lamplus` (default) writes to `Documents\LAM+ Core Explorer\<core>\<YYYY-MM-DD_HHMM>\`;

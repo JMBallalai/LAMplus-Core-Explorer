@@ -19,9 +19,9 @@ authors:
     email: joaoballalai@id.uff.br
     orcid: "https://orcid.org/0000-0002-8896-6816"
 version: "0.5.5"
-date-released: "2026-12-15"
+date-released: "2026-12-16"
 license: MIT
-repository-code: "https://github.com/JMBallalai/lamplus-Core-Explorer"
+repository-code: "https://github.com/JMBallalai/LAMplus-Core-Explorer"
 keywords:
   - XRF core scanning
   - XRF-CS
