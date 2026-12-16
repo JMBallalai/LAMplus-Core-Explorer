@@ -1,5 +1,5 @@
 """
-Fonte: LAM+ Core Explorer 0.5.5 — tests of the accepted input workbooks (simple tables and other laboratories).
+Fonte: LAM+ Core Explorer 1.0.0 — tests of the accepted input workbooks (simple tables and other laboratories).
 Obtido em: synthetic workbooks written by the tests (no real data in the repository).
 Reproduzir: python -m pytest tests/test_inputs.py -q
 """
